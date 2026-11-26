@@ -1,0 +1,15 @@
+# Secrets & local runtime state (NEVER commit to Git!)
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+config.json
+userbot.log*
+
+# Python artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
