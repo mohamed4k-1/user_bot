@@ -9,6 +9,6 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY userbot/ ./userbot/
-COPY export_session.py setup_wizard.py ./
+COPY main.py export_session.py setup_wizard.py ./
 
-CMD ["python", "-m", "userbot"]
+CMD ["python", "main.py"]
